@@ -26,6 +26,14 @@
 
 ---
 
+## 演示视频 / Demo
+
+https://github.com/user-attachments/assets/dba8878d-c2b8-45d3-a851-47089d3c6faa
+
+<sub>Demo BGM: Music by AudioCoffee (https://www.audiocoffee.net/)</sub>
+
+---
+
 ## 界面预览 / Preview
 
 <div align="center">
