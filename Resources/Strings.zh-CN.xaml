@@ -1,0 +1,134 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <!-- 托盘控制卡片 -->
+    <sys:String x:Key="Str_AppName">光屿 Halo</sys:String>
+    <sys:String x:Key="Str_PopupTitle">光屿 Halo 控制面板</sys:String>
+    <sys:String x:Key="Str_StatusLit">✨ 专注小岛已点亮</sys:String>
+    <sys:String x:Key="Str_StatusResting">☁️ 小岛休息中</sys:String>
+    <sys:String x:Key="Str_MoreSettings">更多设置</sys:String>
+    <sys:String x:Key="Str_DimOpacity">背景暗度</sys:String>
+    <sys:String x:Key="Str_DimColor">氛围预设</sys:String>
+    <sys:String x:Key="Str_AtmosphereSleep">晚安好梦</sys:String>
+    <sys:String x:Key="Str_AtmosphereStudy">暖灯书房</sys:String>
+    <sys:String x:Key="Str_AtmosphereNight">蓝莓夜空</sys:String>
+    <sys:String x:Key="Str_AtmosphereCustom">自定义色</sys:String>
+    <sys:String x:Key="Str_UiThemeTitle">界面风格</sys:String>
+    <sys:String x:Key="Str_ThemeCreamName">奶油光屿</sys:String>
+    <sys:String x:Key="Str_ThemeCreamDesc">温暖治愈 · 手账质感</sys:String>
+    <sys:String x:Key="Str_ThemeClassicName">经典极简</sys:String>
+    <sys:String x:Key="Str_ThemeClassicDesc">清爽克制 · 原生风格</sys:String>
+    <sys:String x:Key="Str_PresetBlack">纯黑 (#000000)</sys:String>
+    <sys:String x:Key="Str_PresetAmber">暖色护眼暗琥珀 (#1E1205)</sys:String>
+    <sys:String x:Key="Str_PresetBlue">深蓝夜间 (#071226)</sys:String>
+    <sys:String x:Key="Str_CustomColorTip">添加自定义颜色（色盘 / HEX）</sys:String>
+    <sys:String x:Key="Str_CustomSwatchTipFmt">{0}（左键应用 / 右键删除）</sys:String>
+    <sys:String x:Key="Str_HighlightStrategy">高亮策略</sys:String>
+    <sys:String x:Key="Str_SingleWindow">单窗口</sys:String>
+    <sys:String x:Key="Str_DualWindow">双窗对照</sys:String>
+    <sys:String x:Key="Str_SameApp">同应用</sys:String>
+    <sys:String x:Key="Str_MultiMonitorMode">多显示器模式</sys:String>
+    <sys:String x:Key="Str_MonitorGlobal">全局聚焦（默认）</sys:String>
+    <sys:String x:Key="Str_MonitorIndependent">多屏独立</sys:String>
+    <sys:String x:Key="Str_MonitorPrimaryOnly">仅主屏</sys:String>
+    <sys:String x:Key="Str_BackgroundBlur">背景微模糊</sys:String>
+    <sys:String x:Key="Str_DragAutoFade">拖拽自动透明</sys:String>
+
+    <!-- 自定义取色器 -->
+    <sys:String x:Key="Str_ColorPickerTitle">自定义遮罩颜色</sys:String>
+    <sys:String x:Key="Str_Cancel">取消</sys:String>
+    <sys:String x:Key="Str_ApplyColor">应用颜色</sys:String>
+
+    <!-- 进阶设置页 -->
+    <sys:String x:Key="Str_SettingsWindowTitle">光屿 Halo · 设置</sys:String>
+    <sys:String x:Key="Str_SettingsHeader">光屿 Halo · 设置</sys:String>
+    <sys:String x:Key="Str_TabGeneral">常规与主题</sys:String>
+    <sys:String x:Key="Str_TabHotkeys">快捷键与手势</sys:String>
+    <sys:String x:Key="Str_TabWhitelist">防误伤白名单</sys:String>
+    <sys:String x:Key="Str_WhitelistTrayTip">💡 提示：也可在右下角托盘右键一键忽略最近使用的软件</sys:String>
+    <sys:String x:Key="Str_SettingsSubtitle">所有更改都会自动保存到本地配置文件</sys:String>
+    <sys:String x:Key="Str_SectionGeneral">常规与智能行为</sys:String>
+    <sys:String x:Key="Str_Language">界面语言</sys:String>
+    <sys:String x:Key="Str_LanguageDesc">实时切换界面显示语言，无需重启</sys:String>
+    <sys:String x:Key="Str_LangAuto">跟随系统 (Auto)</sys:String>
+    <sys:String x:Key="Str_LangZh">简体中文</sys:String>
+    <sys:String x:Key="Str_LangEn">English</sys:String>
+    <sys:String x:Key="Str_FadeSpeed">过渡动画速度</sys:String>
+    <sys:String x:Key="Str_FadeSpeedDesc">切换焦点或开关变暗时的淡入淡出时长</sys:String>
+    <sys:String x:Key="Str_FadeFast">快 (100ms)</sys:String>
+    <sys:String x:Key="Str_FadeStandard">标准 (180ms)</sys:String>
+    <sys:String x:Key="Str_FadeSmooth">柔和 (280ms)</sys:String>
+    <sys:String x:Key="Str_DimStep">滚轮 / 触控板调光步进</sys:String>
+    <sys:String x:Key="Str_DimStepDesc">每次滑动或滚动增减的背景暗度幅度</sys:String>
+    <sys:String x:Key="Str_AutoStart">开机自动启动</sys:String>
+    <sys:String x:Key="Str_AutoStartDesc">登录 Windows 时自动在系统托盘静默运行</sys:String>
+    <sys:String x:Key="Str_FullscreenPause">全屏应用自动休眠</sys:String>
+    <sys:String x:Key="Str_FullscreenPauseDesc">检测到全屏视频、游戏或 PPT 演示时自动暂停变暗</sys:String>
+    <sys:String x:Key="Str_HideCapture">截屏 / 录屏隐藏遮罩</sys:String>
+    <sys:String x:Key="Str_HideCaptureDesc">屏幕共享（腾讯会议/Teams/OBS）或截图时遮罩自动隐身（Win10 2004+）</sys:String>
+    <sys:String x:Key="Str_DimTaskbar">同时调暗系统任务栏</sys:String>
+    <sys:String x:Key="Str_DimTaskbarDesc">夜间沉浸写作/阅读时连同任务栏一起柔和变暗，点击依然完全穿透</sys:String>
+    <sys:String x:Key="Str_FollowTheme">跟随系统浅色 / 深色主题预设</sys:String>
+    <sys:String x:Key="Str_FollowThemeDesc">随 Windows 昼夜模式自动切换独立的暗度与颜色预设（开启后调整滑块/色块会自动保存到当前昼夜预设）</sys:String>
+    <sys:String x:Key="Str_ThemeSummaryFmt">当前系统：{0}  |  白天：{1}% {2}  ·  夜间：{3}% {4}</sys:String>
+    <sys:String x:Key="Str_ThemeDay">浅色模式（白天）</sys:String>
+    <sys:String x:Key="Str_ThemeNight">深色模式（夜间）</sys:String>
+
+    <sys:String x:Key="Str_SectionWhitelist">应用白名单（排除列表）</sys:String>
+    <sys:String x:Key="Str_WhitelistDesc">当以下应用获得焦点时，自动取消背景变暗（也可在托盘右键菜单一键忽略最近应用）</sys:String>
+    <sys:String x:Key="Str_WhitelistPlaceholder">输入进程名，如 Snipaste.exe</sys:String>
+    <sys:String x:Key="Str_Add">添加</sys:String>
+    <sys:String x:Key="Str_Remove">移除</sys:String>
+    <sys:String x:Key="Str_WhitelistEmpty">暂无已忽略的应用</sys:String>
+
+    <sys:String x:Key="Str_SectionHotkeys">全局快捷键与手势（点击按钮重新录制）</sys:String>
+    <sys:String x:Key="Str_ResetHotkeys">恢复默认</sys:String>
+    <sys:String x:Key="Str_HotkeyToggle">一键开关变暗</sys:String>
+    <sys:String x:Key="Str_HotkeyToggleDesc">需要至少包含 1 个修饰键 + 主键</sys:String>
+    <sys:String x:Key="Str_HotkeyPeek">按住偷看模式（Peek）</sys:String>
+    <sys:String x:Key="Str_HotkeyPeekDesc">按住瞬间透明，松手立刻恢复变暗</sys:String>
+    <sys:String x:Key="Str_HotkeyScroll">触控板 / 滚轮无极调光</sys:String>
+    <sys:String x:Key="Str_HotkeyScrollDesc">按住修饰键组合后松开即可完成录制</sys:String>
+    <sys:String x:Key="Str_RecordKeyPrompt">请按下组合键... (Esc取消)</sys:String>
+    <sys:String x:Key="Str_RecordModPrompt">按住修饰键... (Esc取消)</sys:String>
+    <sys:String x:Key="Str_ReleaseToConfirm">松开确认</sys:String>
+    <sys:String x:Key="Str_WheelGesture">滚轮/双指</sys:String>
+
+    <sys:String x:Key="Str_ConfigPathFmt">配置文件位置：{0}</sys:String>
+    <sys:String x:Key="Str_ExportConfig">导出配置</sys:String>
+    <sys:String x:Key="Str_ImportConfig">导入配置</sys:String>
+    <sys:String x:Key="Str_ResetAll">重置全部</sys:String>
+    <sys:String x:Key="Str_ResetConfirmTitle">重置光屿配置</sys:String>
+    <sys:String x:Key="Str_ResetConfirmMsg">确定要将暗度、色彩、快捷键、昼夜预设与白名单全部恢复为默认设置吗？</sys:String>
+    <sys:String x:Key="Str_ExportSuccess">配置已成功导出至：{0}</sys:String>
+    <sys:String x:Key="Str_ExportFailed">导出配置失败：{0}</sys:String>
+    <sys:String x:Key="Str_ImportSuccess">配置已成功导入并立即生效！</sys:String>
+    <sys:String x:Key="Str_ImportFailed">导入失败：配置文件格式无效或无法读取。</sys:String>
+    <sys:String x:Key="Str_DialogTitle">光屿</sys:String>
+
+    <!-- 托盘菜单与 HUD -->
+    <sys:String x:Key="Str_TrayTurnOff">关闭专注变暗</sys:String>
+    <sys:String x:Key="Str_TrayTurnOn">开启专注变暗</sys:String>
+    <sys:String x:Key="Str_TrayIgnoreNone">忽略最近应用（暂无记录）</sys:String>
+    <sys:String x:Key="Str_TrayIgnoredFmt">已忽略：{0}</sys:String>
+    <sys:String x:Key="Str_TrayIgnoreRecentFmt">忽略最近应用：{0}</sys:String>
+    <sys:String x:Key="Str_TraySettings">更多设置...</sys:String>
+    <sys:String x:Key="Str_TrayAutoStart">开机自动启动</sys:String>
+    <sys:String x:Key="Str_TrayExit">退出光屿</sys:String>
+    <sys:String x:Key="Str_TrayTipOnFmt">光屿 · 已开启 · {0}% · {1}</sys:String>
+    <sys:String x:Key="Str_TrayTipOff">光屿 · 已暂停</sys:String>
+    <sys:String x:Key="Str_ModeShortSameApp">同应用</sys:String>
+    <sys:String x:Key="Str_ModeShortSingle">单窗口</sys:String>
+    <sys:String x:Key="Str_WhitelistRulePause">聚焦时暂停变暗</sys:String>
+    <sys:String x:Key="Str_WhitelistRuleBright">始终保持高亮</sys:String>
+    <sys:String x:Key="Str_AlwaysBrightDesc">以下应用永不被遮罩盖暗（适合置顶便签、PureRef 参考图、桌面歌词、画中画小窗）</sys:String>
+    <sys:String x:Key="Str_AlwaysBrightPlaceholder">输入进程名，如 PureRef.exe</sys:String>
+    <sys:String x:Key="Str_AlwaysBrightEmpty">暂无始终高亮的应用</sys:String>
+    <sys:String x:Key="Str_HotkeyPin">钉住 / 取消钉住当前窗口</sys:String>
+    <sys:String x:Key="Str_HotkeyPinDesc">将当前窗口加入常亮集合，方便跨应用双窗对照</sys:String>
+    <sys:String x:Key="Str_HudPinned">已钉住常亮</sys:String>
+    <sys:String x:Key="Str_HudUnpinned">已取消钉住</sys:String>
+    <sys:String x:Key="Str_ModeShortDual">双窗</sys:String>
+    <sys:String x:Key="Str_HudEnabled">已开启</sys:String>
+    <sys:String x:Key="Str_HudPaused">已暂停</sys:String>
+</ResourceDictionary>

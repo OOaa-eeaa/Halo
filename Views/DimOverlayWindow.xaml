@@ -1,0 +1,22 @@
+<Window x:Class="FocusCurtain.Views.DimOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="FocusCurtainOverlay"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Focusable="False"
+        IsHitTestVisible="False"
+        Topmost="False"
+        Left="-10000"
+        Top="-10000"
+        Width="1"
+        Height="1">
+    <Border x:Name="DimSurface"
+            Background="#FF000000"
+            Opacity="0"
+            IsHitTestVisible="False" />
+</Window>
