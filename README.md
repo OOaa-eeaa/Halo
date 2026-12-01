@@ -7,6 +7,9 @@
     <a href="https://github.com/OOaa-eeaa/Halo/releases/latest">
       <img src="https://img.shields.io/github/v/release/OOaa-eeaa/Halo?label=Download&color=FCD985&style=flat-square" alt="Latest Release" />
     </a>
+    <a href="https://github.com/OOaa-eeaa/Halo/releases">
+      <img src="https://img.shields.io/github/downloads/OOaa-eeaa/Halo/total?label=Downloads&color=FCD985&style=flat-square" alt="Total Downloads" />
+    </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=flat-square" alt="Platform" />
     <img src="https://img.shields.io/badge/.NET-8.0%20WPF-512BD4?style=flat-square" alt=".NET 8" />
     <img src="https://img.shields.io/badge/Language-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%7C%20English-60CDFF?style=flat-square" alt="Bilingual" />
