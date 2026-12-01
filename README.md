@@ -13,6 +13,9 @@
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=flat-square" alt="Platform" />
     <img src="https://img.shields.io/badge/.NET-8.0%20WPF-512BD4?style=flat-square" alt=".NET 8" />
     <img src="https://img.shields.io/badge/Language-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%7C%20English-60CDFF?style=flat-square" alt="Bilingual" />
+    <a href="LICENSE">
+      <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
+    </a>
   </p>
 </div>
 
@@ -89,6 +92,20 @@ https://github.com/user-attachments/assets/dba8878d-c2b8-45d3-a851-47089d3c6faa
 - **双主题实时热切换（无需重启）**：内置 **奶油光屿（Cream Halo，默认）** 与 **经典极简（Classic Minimal）** 两套完整主题，可在设置页通过可视化预览卡片一键切换。
 - 无边框大圆角主控制卡片、灵动岛 HUD 调光胶囊、3 分页进阶设置窗、全色域无边框取色器与自定义圆角托盘右键菜单。
 - 内置 **简体中文 / English** 实时切换（默认自动跟随系统语言），支持开机自启、JSON 配置自动防抖保存与一键导出/导入。
+
+---
+
+## 安全与隐私说明 / Security & Transparency
+
+- **纯本地离线运行**：本程序**无任何联网请求、无数据采集、无遥测统计**，仅在本地读写 `%LocalAppData%\Halo\settings.json` 与可选的当前用户开机自启项。
+- **公开云端构建**：GitHub Releases 中的所有二进制安装包均由 [GitHub Actions](.github/workflows/build-and-release.yml) 直接从本仓库公开源码自动编译、通过单元测试并附带 `SHA256SUMS.txt` 校验文件，非私下本地打包。
+- **关于 Windows SmartScreen 提示**：由于个人开源项目暂未购买商业代码签名证书，首次运行未签名的 `.exe` 时 Windows 可能会弹出 SmartScreen 提醒；你也可以随时直接克隆源码在本地通过 `dotnet build` / `publish.ps1` 自行编译验证。
+
+---
+
+## 开源协议 / License
+
+本项目基于 [MIT License](LICENSE) 开源。
 
 ---
 

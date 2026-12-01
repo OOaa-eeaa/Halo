@@ -48,6 +48,16 @@ jobs:
             -o publish/standalone
           Copy-Item publish/standalone/Halo.exe publish/standalone/Halo-win-x64-standalone.exe -Force
 
+      - name: Generate SHA256SUMS.txt
+        if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+        run: |
+          $liteHash = (Get-FileHash publish/lite/Halo.exe -Algorithm SHA256).Hash.ToLower()
+          $standaloneHash = (Get-FileHash publish/standalone/Halo-win-x64-standalone.exe -Algorithm SHA256).Hash.ToLower()
+          @(
+            "$liteHash  Halo.exe"
+            "$standaloneHash  Halo-win-x64-standalone.exe"
+          ) | Set-Content -Path publish/SHA256SUMS.txt -Encoding ascii
+
       - name: Upload Build Artifact
         uses: actions/upload-artifact@v4
         with:
@@ -62,3 +72,4 @@ jobs:
           files: |
             publish/lite/Halo.exe
             publish/standalone/Halo-win-x64-standalone.exe
+            publish/SHA256SUMS.txt
