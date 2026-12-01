@@ -17,6 +17,7 @@
       <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
     </a>
   </p>
+  <p><strong>简体中文</strong> &nbsp;|&nbsp; <a href="README_EN.md">English</a></p>
 </div>
 
 ---
